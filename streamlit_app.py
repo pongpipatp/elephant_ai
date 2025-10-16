@@ -8,7 +8,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageOps
 from datetime import datetime
-from keras.layers import TFSMLayer
+from tensorflow.keras.layers import TFSMLayer
 import os
 import tempfile
 
